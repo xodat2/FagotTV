@@ -1,0 +1,17 @@
+package:ar.tvplayer.tv
+package:com.alphainventor.filemanager
+package:com.canal.android.canal
+package:com.crunchyroll.crunchyroid
+package:com.disney.disneyplus
+package:com.ibostore.meplayerib4k
+package:com.rma.speedtesttv
+package:com.skyshowtime.skyshowtime.google
+package:com.tcl.browser
+package:com.tvp.vodtv.tv
+package:com.wbd.stream
+package:com.yablio.sendfilestotv
+package:dev.vodik7.tvquickactions
+package:org.videolan.vlc
+package:pl.cyfrowypolsat.cpgo
+package:pl.streamonline.playlive
+package:pl.tvn.player.tv

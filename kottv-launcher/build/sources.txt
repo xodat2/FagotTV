@@ -1,0 +1,7 @@
+/files/mibox/kottv-launcher/src/pl/mibox/kottv/BluetoothHelper.java
+/files/mibox/kottv-launcher/src/pl/mibox/kottv/HomeActivity.java
+/files/mibox/kottv-launcher/src/pl/mibox/kottv/KotAccessibilityService.java
+/files/mibox/kottv-launcher/src/pl/mibox/kottv/AppRepository.java
+/files/mibox/kottv-launcher/src/pl/mibox/kottv/BootReceiver.java
+/files/mibox/kottv-launcher/src/pl/mibox/kottv/ChristmasDecorView.java
+/files/mibox/kottv-launcher/build/gen/pl/mibox/kottv/R.java
